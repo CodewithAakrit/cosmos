@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cosmos Serenity</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <img src="images/image7.png" alt="Cosmos Serenity">
+    </div>
+
+    <!-- Nav (same for desktop & mobile) -->
+    <nav class="nav" id="navMenu">
+      <a href="#overview"><i class="fa-solid fa-building"></i> Overview</a>
+      <a href="#highlights"><i class="fa-solid fa-star"></i> Highlights</a>
+      <a href="#amenities"><i class="fa-solid fa-dumbbell"></i> Amenities</a>
+      <a href="#plans"><i class="fa-solid fa-list"></i> Plan & Pricing</a>
+      <a href="#photos"><i class="fa-solid fa-image"></i> Photos</a>
+      <a href="#location"><i class="fa-solid fa-location-dot"></i> Location</a>
+      <a href="#"   onclick="openLeadPopup(event)" class="cta-btn">Book Site Visit</a>
+    </nav>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+</header>
+
+
+
+
+
+
+
+
+<section class="hero-section">
+  <picture>
+    <!-- Mobile vertical image -->
+    <source media="(max-width: 768px)" srcset="images/mobile-landscape.jpeg">
+
+    <!-- Desktop / laptop landscape image -->
+    <img src="images/image19.jpg" alt="Hero Image">
+  </picture>
+</section>
+
+
+
+<section class="about-gold" id="overview">
+  <div class="gold-card">
+
+    <!-- Image -->
+    <div class="gold-image">
+      <img src="images/image15.png" alt="Cosmos Serenity Virar West">
+    </div>
+
+    <!-- Content -->
+    <div class="gold-content">
+      <span class="gold-tag">ABOUT THE PROJECT</span>
+      <h2>Cosmos Serenity Virar West</h2>
+      <p>
+        The Landmark of Global City Cosmos Serenity is a 22-storey architectural landmark
+        designed for those who refuse to compromise on space or lifestyle. Nestled in the
+        heart of the well-planned Global City township, these homes offer mirror-finish
+        interiors and smart layouts that maximize every square inch. It’s a sophisticated
+        sanctuary that bridges the gap between urban convenience and suburban peace.
+      </p>
+
+      <a href="#"  onclick="openLeadPopup(event)" class="gold-btn">Book Site Visit</a>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="compact-highlights" id="highlights">
+  <div class="compact-grid">
+
+    <div class="c-item">
+      <i class="fa-solid fa-location-dot"></i>
+      <h4>Prime Global City Location</h4>
+      <p>Premium well-planned township</p>
+    </div>
+
+    <div class="c-item">
+      <i class="fa-solid fa-building"></i>
+      <h4>Hiranandani-Style Design</h4>
+      <p>22-storey grand elevation</p>
+    </div>
+
+    <div class="c-item">
+      <i class="fa-solid fa-door-open"></i>
+      <h4>Double-Height Lobby</h4>
+      <p>Luxury designer entrance</p>
+    </div>
+
+    <div class="c-item">
+      <i class="fa-solid fa-ruler-combined"></i>
+      <h4>Extra-Spacious Layouts</h4>
+      <p>Smart utility planning</p>
+    </div>
+
+    <div class="c-item">
+      <i class="fa-solid fa-sun"></i>
+      <h4>Private Decks</h4>
+      <p>Sundeck & balconies</p>
+    </div>
+
+    <div class="c-item">
+      <i class="fa-solid fa-spa"></i>
+      <h4>Rooftop Luxury</h4>
+      <p>40+ lifestyle amenities</p>
+    </div>
+
+    <div class="c-item">
+      <i class="fa-solid fa-users"></i>
+      <h4>Dual Club Access</h4>
+      <p>Private + ClubOne</p>
+    </div>
+
+    <div class="c-item">
+      <i class="fa-solid fa-shield-halved"></i>
+      <h4>3-Tier Security</h4>
+      <p>24×7 gated safety</p>
+    </div>
+
+  </div>
+<div class="highlights-dots">
+  <span class="dot active"></span>
+  <span class="dot"></span>
+  <span class="dot"></span>
+  <span class="dot"></span>
+  <span class="dot"></span>
+  <span class="dot"></span>
+  <span class="dot"></span>
+  <span class="dot"></span>
+</div>
+
+
+</section>
+
+
+
+<section class="amenities-section" id="amenities">
+  <h2 class="amenities-title">Cosmos Serenity Amenities</h2>
+  <p class="amenities-subtitle">
+    40+ modern amenities designed for every generation.
+  </p>
+
+  <div class="amenities-grid">
+
+    <div class="amenity-item"><i class="fa-solid fa-star"></i><span>Star Gazing Deck</span></div>
+    <div class="amenity-item"><i class="fa-solid fa-umbrella-beach"></i><span>Pergola Lounge</span></div>
+    <div class="amenity-item"><i class="fa-solid fa-spa"></i><span>Meditation Area</span></div>
+    <div class="amenity-item"><i class="fa-solid fa-book-open"></i><span>Reading Area</span></div>
+    <div class="amenity-item"><i class="fa-solid fa-paw"></i><span>Pet Park</span></div>
+
+    <div class="amenity-item"><i class="fa-solid fa-martini-glass"></i><span>Party Lawn</span></div>
+    <div class="amenity-item"><i class="fa-solid fa-fire"></i><span>Barbeque Spot</span></div>
+    <div class="amenity-item"><i class="fa-solid fa-music"></i><span>Entertainment Area</span></div>
+
+    <div class="amenity-item"><i class="fa-solid fa-person-running"></i><span>Jogging Track</span></div>
+    <div class="amenity-item"><i class="fa-solid fa-child"></i><span>Children’s Play Area</span></div>
+    <div class="amenity-item"><i class="fa-solid fa-skating"></i><span>Skating Zone</span></div>
+
+    <div class="amenity-item"><i class="fa-solid fa-champagne-glasses"></i><span>Banquet Hall</span></div>
+    <div class="amenity-item"><i class="fa-solid fa-seedling"></i><span>Multipurpose Lawn</span></div>
+    <div class="amenity-item"><i class="fa-solid fa-table-tennis-paddle-ball"></i><span>Pickleball Court</span></div>
+    <div class="amenity-item"><i class="fa-solid fa-bucket"></i><span>Sandpit</span></div>
+
+    <div class="amenity-item"><i class="fa-solid fa-dumbbell"></i><span>Indoor Gym</span></div>
+    <div class="amenity-item"><i class="fa-solid fa-basketball"></i><span>Multipurpose Court</span></div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+<section class="fp-gold-section" id="plans">
+  <h2 class="fp-gold-title">Cosmos Serenity Floor Plan & Pricing</h2>
+  <p class="fp-gold-subtitle">
+    Spacious layouts designed for maximum ventilation and comfort.
+  </p>
+
+  <div class="fp-gold-grid">
+
+    <!-- 2 BHK -->
+    <div class="fp-gold-card">
+      <div class="fp-image">
+        <img src="images/image16.png" alt="2 BHK Floor Plan">
+      </div>
+      <h3>Unit Plan – 2 BHK</h3>
+      <p class="fp-area">Area: <span>694 Sq.ft.</span></p>
+      <p class="fp-price">₹ 65 Lacs*</p>
+      <a href="#"  onclick="openLeadPopup(event)" class="fp-btn">View Floor Plan</a>
+    </div>
+
+    <!-- 3 BHK -->
+    <div class="fp-gold-card">
+      <div class="fp-image">
+        <img src="images/image17.png" alt="3 BHK Floor Plan">
+      </div>
+      <h3>Unit Plan – 3 BHK</h3>
+      <p class="fp-area">Area: <span>1008 Sq.ft.</span></p>
+      <p class="fp-price request">Price on Request</p>
+      <a href="#"  onclick="openLeadPopup(event)" class="fp-btn">View Floor Plan</a>
+    </div>
+
+    <!-- 4 BHK -->
+    <div class="fp-gold-card">
+      <div class="fp-image">
+        <img src="images/image11.png" alt="4 BHK Floor Plan">
+      </div>
+      <h3>Unit Plan – 4 BHK</h3>
+      <p class="fp-area">Area: <span>1458 Sq.ft.</span></p>
+      <p class="fp-price request">Price on Request</p>
+      <a href="#"  onclick="openLeadPopup(event)" class="fp-btn">View Floor Plan</a>
+    </div>
+
+  </div>
+  <div class="fp-dots">
+  <span class="dot active"></span>
+  <span class="dot"></span>
+  <span class="dot"></span>
+</div>
+
+</section>
+
+
+
+
+
+<section class="gallery-card-section" id="photos">
+  <h2 class="gallery-card-title">Cosmos Serenity Photos</h2>
+  <p class="gallery-card-subtitle">
+    A glimpse into your future home.
+  </p>
+
+  <div class="gallery-card-grid">
+
+    <!-- 10 Image Cards -->
+    <div class="gallery-card">
+      <img src="images/image6.png" alt="Cosmos Serenity Photo">
+    </div>
+    <div class="gallery-card">
+      <img src="images/image9.png" alt="Cosmos Serenity Photo">
+    </div>
+    <div class="gallery-card">
+      <img src="images/image12.png" alt="Cosmos Serenity Photo">
+    </div>
+    <div class="gallery-card">
+      <img src="images/image15.png" alt="Cosmos Serenity Photo">
+    </div>
+    <div class="gallery-card">
+      <img src="images/image21.png" alt="Cosmos Serenity Photo">
+    </div>
+
+    <div class="gallery-card">
+      <img src="images/image23.png" alt="Cosmos Serenity Photo">
+    </div>
+    <div class="gallery-card">
+      <img src="images/image3.png" alt="Cosmos Serenity Photo">
+    </div>
+    <div class="gallery-card">
+      <img src="images/image5.png" alt="Cosmos Serenity Photo">
+    </div>
+    <div class="gallery-card">
+      <img src="images/image14.png" alt="Cosmos Serenity Photo">
+    </div>
+    <div class="gallery-card">
+      <img src="images/image8.png" alt="Cosmos Serenity Photo">
+    </div>
+
+  </div>
+
+  <a href="#"  onclick="openLeadPopup(event)" class="gallery-card-btn">View More Photos</a>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="location-card-section" id="location">
+  <div class="location-card">
+
+    <!-- Image -->
+    <div class="location-card-image">
+      <img src="images/image25.png" alt="Cosmos Serenity Location Map">
+    </div>
+
+    <!-- Content -->
+    <div class="location-card-content">
+      <h2>Cosmos Serenity Location Advantage</h2>
+      <p class="location-tagline">At the center of connectivity.</p>
+
+      <ul class="location-points">
+        <li><strong>Transport:</strong> 7 mins to Virar Railway Station · Near Coastal Road</li>
+        <li><strong>Education:</strong> 2 mins to Rustomjee Cambridge School · Matrix Academy</li>
+        <li><strong>Daily Needs:</strong> 1 min to McDonald’s · 5 mins to D-Mart</li>
+        <li><strong>Future Growth:</strong> Virar–Alibaug Corridor appreciation zone</li>
+      </ul>
+
+      <a href="#"  onclick="openLeadPopup(event) " class="location-card-btn">View on Map</a>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+<section class="developer-section">
+  <h2 class="developer-title">About the Developer</h2>
+
+  <div class="developer-card">
+
+    <div class="developer-item">
+      <i class="fa-solid fa-key"></i>
+      <h3>5000+</h3>
+      <p>Happy Families</p>
+    </div>
+
+    <div class="developer-divider"></div>
+
+    <div class="developer-item">
+      <i class="fa-solid fa-building"></i>
+      <h3>24+</h3>
+      <p>Years in the Industry</p>
+    </div>
+
+    <div class="developer-divider"></div>
+
+    <div class="developer-item">
+      <i class="fa-solid fa-map"></i>
+      <h3>60 Lacs+</h3>
+      <p>Sq.Ft. Area Developed</p>
+    </div>
+
+    <div class="developer-divider"></div>
+
+    <div class="developer-item">
+      <i class="fa-solid fa-city"></i>
+      <h3>30+</h3>
+      <p>Landmark Projects</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+<div class="lead-popup-overlay" id="leadPopup">
+
+  <div class="lead-popup-card">
+
+    <!-- Close -->
+    <button class="popup-close" onclick="closeLeadPopup()">×</button>
+
+    <h2>Book Your Site Visit Now</h2>
+    <p class="popup-subtitle">
+      Enter your details below. Our team will call you shortly.
+    </p>
+
+    <form class="popup-form">
+
+      <div class="popup-group">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="popup-group">
+        <label>WhatsApp Number</label>
+        <input type="tel" placeholder="Enter WhatsApp number" required>
+      </div>
+
+      <div class="popup-group">
+        <label>Email ID</label>
+        <input type="email" placeholder="Enter email address">
+      </div>
+
+      <div class="popup-group">
+        <label>Configuration</label>
+        <select required>
+          <option value="">Select Configuration</option>
+          <option>2 BHK – 65 Lacs Onwards*</option>
+          <option>3 BHK – On Request</option>
+          <option>4 BHK – On Request</option>
+        </select>
+      </div>
+
+      <button type="submit" class="popup-submit">
+        Submit
+      </button>
+
+    </form>
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
+<footer class="footer-elite">
+
+  <div class="footer-main">
+
+    <!-- LEFT : BRAND -->
+    <div class="footer-box footer-brand">
+      <img src="images/image7.png" alt="Cosmos Serenity" class="footer-logo">
+      <p class="brand-text">
+        Luxury Residences at Virar West
+      </p>
+    </div>
+
+    <div class="footer-line"></div>
+
+    <!-- CENTER : RERA + QR -->
+    <div class="footer-box footer-rera">
+      <p>
+        <strong>Project MahaRERA No.</strong><br>
+        P9900080932
+      </p>
+
+      <p>
+        <strong>Agent MahaRERA No.</strong><br>
+        A031242503333
+      </p>
+
+      <div class="rera-qr-wrap">
+        <img src="images/image13.png" alt="MahaRERA QR Code">
+      </div>
+
+      <a href="https://maharera.maharashtra.gov.in/" target="_blank" class="rera-link">
+        https://maharera.maharashtra.gov.in
+      </a>
+    </div>
+
+    <div class="footer-line"></div>
+
+    <!-- RIGHT : DISCLAIMER -->
+    <div class="footer-box footer-disclaimer">
+      <p>
+        <strong>Disclaimer:</strong> This is an informational website owned and managed by
+        <strong>Prop Grandeur</strong>, an authorized channel partner registered under
+        RERA ID A031242503333. This is not the official website of the developer.
+        All images, floor plans, and project details are for representational purposes only
+        and may be subject to change. All trademarks belong to their respective owners.
+        Enquiries from this website are handled solely by Prop Grandeur.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM STRIP -->
+  <div class="footer-bottom">
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <span>|</span>
+      <a href="#">Terms & Conditions</a>
+    </div>
+
+    <p class="footer-copy">
+      © 2026 Prop Grandeur. All Rights Reserved.
+    </p>
+  </div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+<script src="js/main.js"></script>
+</body>
+</html>

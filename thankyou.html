@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thank You | Cosmos Serenity</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold: #d4a017;
+      --gold-dark: #b08d57;
+      --gold-soft: #f1e6c8;
+      --dark: #1c1c1c;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #ffffff;
+      color: var(--dark);
+    }
+
+    /* SECTION */
+    .thankyou-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    /* CARD */
+    .thankyou-card {
+      max-width: 520px;
+      width: 100%;
+      text-align: center;
+      padding: 50px 40px;
+      border-radius: 22px;
+      border: 1px solid var(--gold-soft);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+    }
+
+    /* ICON */
+    .thankyou-icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 25px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #fff;
+      font-size: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+    }
+
+    /* TEXT */
+    .thankyou-card h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 42px;
+      margin-bottom: 12px;
+    }
+
+    .thankyou-message {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .thankyou-subtext {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 35px;
+      line-height: 1.7;
+    }
+
+    /* BUTTONS */
+    .thankyou-actions {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-outline {
+      padding: 12px 26px;
+      border-radius: 30px;
+      border: 1px solid var(--gold-dark);
+      color: var(--gold-dark);
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--gold-dark);
+      color: #fff;
+    }
+
+    .btn-gold {
+      padding: 12px 30px;
+      border-radius: 30px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #000;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* MOBILE */
+    @media (max-width: 576px) {
+      .thankyou-card {
+        padding: 40px 25px;
+      }
+
+      .thankyou-card h1 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="thankyou-section">
+    <div class="thankyou-card">
+
+      <div class="thankyou-icon">✓</div>
+
+      <h1>Thank You!</h1>
+
+      <p class="thankyou-message">
+        Your enquiry for <strong>Cosmos Serenity</strong> has been successfully received.
+      </p>
+
+      <p class="thankyou-subtext">
+        Our relationship manager will contact you shortly to assist you with pricing,
+        floor plans, and site visit details.
+      </p>
+
+      <div class="thankyou-actions">
+        <a href="/" class="btn-outline">Back to Home</a>
+        <a href="tel:+919999999999" class="btn-gold">Call Now</a>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
